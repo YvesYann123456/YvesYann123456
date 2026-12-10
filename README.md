@@ -1,16 +1,16 @@
-## Hi there 👋
+# 👋 Hi there, I'm Yves!
 
-<!--
-**YvesYann123456/YvesYann123456** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 I am a freshman majoring in Computer Science at a Sino-Foreign Cooperative University.
+🌍 Preparing for studying abroad and open to global opportunities.
+💻 Currently exploring the "Big Three": **C**, **Java**, and **Python**.
+🎯 Goal: Becoming a well-rounded Software Engineer.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack & Tools I am learning:
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📫 How to reach me:
+- 📧 Email: 366089767+YvesYann123456@users.noreply.github.com

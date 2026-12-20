@@ -1,6 +1,5 @@
 # 👋 Hi there, I'm Yves!
 
-🎓 I am a freshman majoring in Computer Science at a Sino-Foreign Cooperative University.
 🌍 Preparing for studying abroad and open to global opportunities.
 💻 Currently exploring the "Big Three": **C**, **Java**, and **Python**.
 🎯 Goal: Becoming a well-rounded Software Engineer.
